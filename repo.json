@@ -1,0 +1,12 @@
+{
+  "format": 4,
+  "name": "graphify-compose",
+  "description": "Docker stack running a graphify knowledge-graph MCP server and web explorer over every project under one root",
+  "topics": [
+    "docker-compose",
+    "graphify",
+    "knowledge-graph",
+    "mcp",
+    "self-hosted"
+  ]
+}
