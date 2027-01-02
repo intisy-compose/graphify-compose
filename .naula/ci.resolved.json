@@ -1,16 +1,7 @@
 {
   "format": 1,
-  "from": "8306219c756839883b1310fa9a9a8e7e3ea3d44c4a121265bd44d5a2039a8ea1",
+  "from": "910ef2431c384cb4e02dca9d3f477eed34b701ba0ba96b4624c224306722d56d",
   "jobs": {
-    "stack": {
-      "run": [
-        ["cmake","-P",{"source":"shared/stack.cmake"},"graphify-compose"]
-      ],
-      "minutes": 15,
-      "tools": {
-        "cmake": "4.4.4"
-      }
-    },
     "readme": {
       "run": [
         ["node",{"source":".github/actions/generate-readme/generate-readme.ts"},"--offline","--repository","intisy-compose/graphify-compose","--output","README.md"]
@@ -21,6 +12,15 @@
       "minutes": 10,
       "tools": {
         "node": "24.23.0"
+      }
+    },
+    "stack": {
+      "run": [
+        ["cmake","-P",{"source":"shared/stack.cmake"},"graphify-compose"]
+      ],
+      "minutes": 15,
+      "tools": {
+        "cmake": "4.4.4"
       }
     }
   }
